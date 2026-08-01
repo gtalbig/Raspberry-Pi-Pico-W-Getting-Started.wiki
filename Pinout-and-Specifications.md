@@ -15,7 +15,7 @@ A look-up page for the technical details you'll return to while building. It cov
 
 ## Board Specifications
 
-![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/specs-strip.png)
+![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/specs-strip.png)
 
 
 | Specification | Value |
