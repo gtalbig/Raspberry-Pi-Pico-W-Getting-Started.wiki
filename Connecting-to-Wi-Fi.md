@@ -33,24 +33,24 @@ Make sure you have:
 
 1. In Thonny, open a **new file** (click the **New** icon).
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e5c66685-f381-40f4-8616-f216491dbd54" />
+    <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e5c66685-f381-40f4-8616-f216491dbd54" />
 
 2. **Type the program**, replacing the two placeholder values with your own network details:
 
-```python
-   import network
-   from time import sleep
+    ```python
+       import network
+       from time import sleep
 
-   wlan = network.WLAN(network.STA_IF)
-   wlan.active(True)
-   wlan.connect("YOUR_NETWORK_NAME", "YOUR_PASSWORD")
+       wlan = network.WLAN(network.STA_IF)
+       wlan.active(True)
+       wlan.connect("YOUR_NETWORK_NAME", "YOUR_PASSWORD")
 
-   while not wlan.isconnected():
-       print("Connecting...")
-       sleep(0.5)
+       while not wlan.isconnected():
+           print("Connecting...")
+           sleep(0.5)
 
-   print("Connected. IP address:", wlan.ifconfig()[0])
-```
+       print("Connected. IP address:", wlan.ifconfig()[0])
+    ```
 
 3. Save the file to the board (any name is fine for testing).
 
