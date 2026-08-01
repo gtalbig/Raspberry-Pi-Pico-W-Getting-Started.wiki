@@ -63,13 +63,17 @@ Make sure you have:
 
 ## Result
 
-After a few "Connecting…" lines, the Shell prints the board's address on your network:
+After a few "Waiting for connection…" lines, the Shell prints the board's address on your network:
 
 ```text
-Connecting...
-Connecting...
-Connected. IP address: 192.168.1.42
+Waiting for connection...
+Waiting for connection...
+Connected to X
+Network configuration: (Y.Y.Y.Y)
 ```
+
+<img width="617" height="181" alt="image" src="https://github.com/user-attachments/assets/9654b557-6c99-4429-a132-40435a4b1c5a" />
+
 
 The Pico W is now on your Wi-Fi network and ready for internet-connected projects.
 
