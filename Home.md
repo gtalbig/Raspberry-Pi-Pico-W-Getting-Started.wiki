@@ -1,4 +1,5 @@
-![Raspberry Pi Pico W](https://raw.githubusercontent.com/gtalbig/pico-w-guide/main/images/banner.png)
+
+<img width="1280" height="420" alt="banner (1)" src="https://github.com/user-attachments/assets/436bfa34-de4a-44e6-9e78-7c084cb7c0a7" />
 
 **A practical guide to the Raspberry Pi Pico W — from first flash to a Wi-Fi–connected board.**
 
