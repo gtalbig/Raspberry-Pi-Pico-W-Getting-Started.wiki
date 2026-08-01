@@ -84,7 +84,7 @@ The pins you'll reach for most often:
 
 | Limit | Value |
 |-------|-------|
-| GPIO logic level | **3.3 V** (not 5V tolerant⚠️) |
+| GPIO logic level | **3.3 V** |
 | Max current **per** GPIO pin | ~12 mA |
 | Recommended total GPIO current | ≤ 50 mA combined |
 | VSYS input range | 1.8 – 5.5 V |
