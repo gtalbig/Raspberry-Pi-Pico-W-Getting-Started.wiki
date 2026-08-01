@@ -4,7 +4,7 @@
 
 Connect the Pico W to a **2.4 GHz Wi-Fi network** and confirm the connection by printing the board's IP address. This is what unlocks the "W" in Pico W.
 
-![Wi-Fi connection sequence: activate the Wi-Fi radio, send the network name and password, wait while the board connects, then print the assigned IP address](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/wifi-flow.png)
+![Wi-Fi connection sequence: activate the Wi-Fi radio, send the network name and password, wait while the board connects, then print the assigned IP address](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/wifi-flow.png)
 
 *Figure 1. What the connection code does, step by step.*
 
@@ -63,7 +63,7 @@ Make sure you have:
 5. Watch the **Shell** panel while the board connects.
 
 > [!TIP]
-> A ready-made version is available as [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/wifi_connect.py).
+> A ready-made version is available as [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/wifi_connect.py).
 
 ---
 
