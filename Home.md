@@ -52,10 +52,9 @@ A full external walkthrough on YouTube: [Getting Started with MicroPython and th
 
 | File | Format | Description |
 |------|:------:|-------------|
-| [`blink.py`](https://github.com/gtalbig/pico-w-guide/blob/main/files/blink.py) | Python | Onboard-LED blink program |
-| [`wifi_connect.py`](https://github.com/gtalbig/pico-w-guide/blob/main/files/wifi_connect.py) | Python | Minimal Wi-Fi connection script |
-| [Pico W Quick Reference](https://github.com/gtalbig/pico-w-guide/raw/main/files/Pico-W-Quick-Reference.pdf) | PDF | One-page printable reference |
-
+| [`blink.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/blink.py) | Python | Onboard-LED blink program |
+| [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/wifi_connect.py) | Python | Minimal Wi-Fi connection script |
+| [Pico W Quick Reference](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/raw/main/files/Pico-W-Quick-Reference.pdf) | PDF | One-page printable reference |
 ---
 
 ## Contact
