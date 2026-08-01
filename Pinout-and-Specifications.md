@@ -86,8 +86,7 @@ The pins you'll reach for most often:
 | VSYS input range | 1.8 – 5.5 V |
 | 3V3 output | 3.3 V (limited current — not for motors) |
 
-![Voltage safe-range gauge: VSYS input is safe from 1.8 to 5.5 volts, above 5.5 volts risks damage, and GPIO logic runs at 3.3 volts and is not 5 volt tolerant](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/voltage-range.png)
-
+![Voltage safe-range gauge: VSYS input is safe from 1.8 to 5.5 volts, above 5.5 volts risks damage, and GPIO logic runs at 3.3 volts and is not 5 volt tolerant](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/voltage-range.png)
 ---
 
 ## MicroPython Modules
