@@ -4,7 +4,8 @@
 
 A quick-reference page for the technical details you'll return to while building — specifications, the full pinout, safe electrical limits, and the modules you'll import.
 
-![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/specs-strip.png)
+<img width="800" height="100" alt="specs-strip (1)" src="https://github.com/user-attachments/assets/a5bc9911-9d1e-4799-a33e-c004498ee0a8" />
+
 
 ## On This Page
 - [Board Specifications](#board-specifications)
