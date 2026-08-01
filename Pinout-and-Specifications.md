@@ -1,0 +1,97 @@
+# Pinout and Specifications
+
+[Home](Home) › Pinout and Specifications
+
+A look-up page for the technical details you'll return to while building. It covers, in order:
+
+- [Board specifications](#board-specifications) — processor, memory, wireless, and power at a glance
+- [Pinout diagram](#pinout-diagram) — a labelled map of the pin header
+- [Pin categories](#pin-categories) — what each type of pin is for
+- [Key pins](#key-pins) — the specific pins you'll use most often
+- [Electrical limits](#electrical-limits) — safe voltage and current values
+- [MicroPython modules](#micropython-modules) — what to import for common jobs
+
+---
+
+## Board Specifications
+
+| Specification | Value |
+|---------------|-------|
+| **Microcontroller** | RP2040 (dual-core Arm Cortex-M0+) |
+| **Clock speed** | 133 MHz |
+| **SRAM** | 264 KB |
+| **Flash storage** | 2 MB (onboard) |
+| **Wireless** | 2.4 GHz Wi-Fi 802.11n + Bluetooth 5.2 |
+| **Wireless chip** | Infineon CYW43439 |
+| **GPIO pins** | 26 exposed (of 40 on the header) |
+| **Analog inputs (ADC)** | 3 (12-bit) |
+| **Interfaces** | 2 × UART, 2 × SPI, 2 × I²C, 16 × PWM |
+| **Operating voltage** | 3.3 V logic |
+| **Input voltage (VSYS)** | 1.8 – 5.5 V |
+| **Dimensions** | 51 × 21 mm |
+
+---
+
+## Pinout Diagram
+
+![Labelled pinout of the Raspberry Pi Pico W showing the top rows of the pin header, colour-coded by function](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/pinout.png)
+
+*Figure 1. Pico W pin header (top rows shown). Colours indicate pin function — see the [pin categories](#pin-categories) table below.*
+
+---
+
+## Pin Categories
+
+| Category | Colour | Purpose |
+|----------|--------|---------|
+| **GPIO / digital** | 🔵 Cyan | General-purpose digital input/output |
+| **Power** | 🔴 Raspberry | Supply and output voltages (VBUS, VSYS, 3V3) |
+| **ADC-capable** | 🟢 Green | Pins that can read analog voltages (GP26–GP28) |
+| **Control** | 🟠 Amber | Board control (RUN, 3V3_EN) |
+| **Ground** | ⚫ Grey | Common ground (GND) |
+
+---
+
+## Key Pins
+
+The pins you'll reach for most often:
+
+| Pin | Physical # | Use |
+|-----|:----------:|-----|
+| **3V3** | 36 | 3.3 V regulated output for sensors |
+| **VSYS** | 39 | Main system power input (1.8–5.5 V) |
+| **VBUS** | 40 | 5 V from the USB connection |
+| **GND** | multiple | Common ground (several along both edges) |
+| **GP0 / GP1** | 1 / 2 | Default UART0 TX / RX |
+| **GP26 / GP27 / GP28** | 31 / 32 / 34 | Analog inputs (ADC) |
+| **"LED"** | *(internal)* | Onboard LED — addressed by name, not number |
+
+---
+
+## Electrical Limits
+
+> [!CAUTION]
+> Exceeding these values can permanently damage the board. When in doubt, stay well inside them.
+
+| Limit | Value |
+|-------|-------|
+| GPIO logic level | **3.3 V** (⚠️ not 5 V tolerant) |
+| Max current **per** GPIO pin | ~12 mA |
+| Recommended total GPIO current | ≤ 50 mA combined |
+| VSYS input range | 1.8 – 5.5 V |
+| 3V3 output | 3.3 V (limited current — not for motors) |
+
+---
+
+## MicroPython Modules
+
+| Import | Used for | First appears in |
+|--------|----------|------------------|
+| `machine` | Pins, ADC, PWM, buses | [[Blinking the Onboard LED]] |
+| `time` | Delays and timing | [[Blinking the Onboard LED]] |
+| `network` | Wi-Fi connection | [[Connecting to Wi-Fi]] |
+| `urequests` | Fetching and sending web data | Beyond this guide |
+
+---
+
+**Related:** [[Meet the Pico W]] · [[Connecting to Wi-Fi]] · [Download the one-page PDF reference](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/raw/main/files/Pico-W-Quick-Reference.pdf)
