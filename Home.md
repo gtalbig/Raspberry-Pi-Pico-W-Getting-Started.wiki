@@ -1,6 +1,5 @@
 
-<img width="1000" height="240" alt="banner (3)" src="https://github.com/user-attachments/assets/22b19033-4dae-4988-8d3d-3b6bb6ea82d9" />
-
+<img width="2560" height="840" alt="banner (3)" src="https://github.com/user-attachments/assets/f2c6eafc-ff8e-49e0-aa03-881dedfff1c3" />
 
 **A practical guide to the Raspberry Pi Pico W — from first flash to a Wi-Fi–connected board.**
 
