@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p><img src="https://raw.githubusercontent.com/gtalbig/pico-w-guide/main/images/banner.png" alt="Raspberry Pi Pico W"></p>
+<img width="1280" height="420" alt="banner" src="https://github.com/user-attachments/assets/b795bd6c-e6a4-4383-a373-ea845caf1603" />
 <p><strong>A practical guide to the Raspberry Pi Pico W — from first flash to a Wi-Fi–connected board.</strong></p>
 <blockquote>
 <p>[!NOTE]
