@@ -2,6 +2,11 @@
 
 [Home](Home) › Pinout and Specifications
 
+A quick-reference page for the technical details you'll return to while building — specifications, the full pinout, safe electrical limits, and the modules you'll import.
+
+![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/specs-strip.png)
+
+## On This Page
 ## On This Page
 - [Board Specifications](#board-specifications)
 - [Pinout Diagram](#pinout-diagram)
@@ -13,9 +18,6 @@
 ---
 
 ## Board Specifications
-
-![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/specs-strip.png)
-
 
 | Specification | Value |
 |---------------|-------|
@@ -83,6 +85,8 @@ The pins you'll reach for most often:
 | Recommended total GPIO current | ≤ 50 mA combined |
 | VSYS input range | 1.8 – 5.5 V |
 | 3V3 output | 3.3 V (limited current — not for motors) |
+
+![Voltage safe-range gauge: VSYS input is safe from 1.8 to 5.5 volts, above 5.5 volts risks damage, and GPIO logic runs at 3.3 volts and is not 5 volt tolerant](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/voltage-range.png)
 
 ---
 
