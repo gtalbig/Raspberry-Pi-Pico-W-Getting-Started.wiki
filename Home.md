@@ -38,9 +38,6 @@ If the board is new to you, follow the pages in order — each one builds on the
 | [[Connecting to Wi-Fi]] | Joining the board to a wireless network |
 | [[Pinout and Specifications]] | Pins, specifications, and electrical limits |
 
-> [!TIP]
-> Every page links to the next, and the sidebar on the right stays with you throughout.
-
 ---
 
 ## Watch a Walkthrough
