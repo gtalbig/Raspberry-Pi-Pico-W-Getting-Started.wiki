@@ -43,9 +43,11 @@ If the board is new to you, follow the pages in order — each one builds on the
 
 ---
 
-## Video Walkthrough
+## Watch a Walkthrough
 
-A full external walkthrough on YouTube: [Getting Started with MicroPython and the Raspberry Pi Pico](https://www.youtube.com/watch?v=jyfxGpDIYdk).
+Prefer to follow along on video? This walkthrough covers the same ground — installing MicroPython and running your first program on the Pico, start to finish.
+
+▶ **[Getting Started with MicroPython and the Raspberry Pi Pico](https://www.youtube.com/watch?v=jyfxGpDIYdk)**
 
 ---
 
