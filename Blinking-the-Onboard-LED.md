@@ -39,7 +39,7 @@ Make sure you have:
 
 ```python
    from machine import Pin
-   from time import sleep
+   import time
 
    led = Pin("LED", Pin.OUT)   # onboard LED
 
