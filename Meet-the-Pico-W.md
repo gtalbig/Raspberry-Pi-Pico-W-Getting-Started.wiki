@@ -77,7 +77,7 @@ You will use this LED in your first program, so it is worth remembering now: ref
 
 What happens, in order, each time the board receives power:
 
-![Boot sequence: power applied, then a BOOTSEL check — if held, the board appears as an RPI-RP2 USB drive ready to flash; if not, the RP2040 loads firmware, runs main.py automatically, and loops until power is removed](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/boot-sequence.png)
+![Boot sequence: power applied, then a BOOTSEL check — if held, the board appears as an RPI-RP2 USB drive ready to flash; if not, the RP2040 loads firmware, runs main.py automatically, and loops until power is removed](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/boot-sequence.png)
 
 ---
 
