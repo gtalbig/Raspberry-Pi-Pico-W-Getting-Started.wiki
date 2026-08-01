@@ -23,7 +23,7 @@
 
 If the board is new to you, follow the pages in order — each one builds on the last.
 
-![Learning path: Meet the Pico W, then Working with MicroPython, then Installing MicroPython, then Blinking the LED, then Connecting to Wi-Fi, then the Pinout Reference](https://github.com/user-attachments/assets/544890e4-0407-4416-876a-f8e947fd2192)
+![Learning path: Meet the Pico W, then Working with MicroPython, then Installing MicroPython, then Blinking the LED, then Connecting to Wi-Fi, then the Pinout Reference](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/learning-path%20(1).png)
 
 ---
 
