@@ -55,9 +55,9 @@ Prefer to follow along on video? This walkthrough covers the same ground — ins
 
 | File | Format | Description |
 |------|:------:|-------------|
-| [`blink.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/blink.py) | Python | Onboard-LED blink program |
-| [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/wifi_connect.py) | Python | Minimal Wi-Fi connection script |
-| [Pico W Quick Reference](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/Pico-W-Quick-Reference.pdf) | PDF | One-page printable reference |
+| [`blink.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/blink.py) | Python | Onboard-LED blink program |
+| [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/wifi_connect.py) | Python | Minimal Wi-Fi connection script |
+| [Pico W Quick Reference](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/Pico-W-Quick-Reference.pdf) | PDF | One-page printable reference |
 ---
 
 ## Contact
