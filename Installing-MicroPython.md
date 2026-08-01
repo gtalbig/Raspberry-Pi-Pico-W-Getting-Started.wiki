@@ -4,7 +4,7 @@
 
 Install the **MicroPython firmware** onto a new Pico W so it can run Python programs. You do this once per board.
 
-![The flashing flow at a glance: hold BOOTSEL and plug in USB, the board mounts as the RPI-RP2 drive, Thonny installs MicroPython, and the board reboots into MicroPython](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/install-flow.png)
+![The flashing flow at a glance: hold BOOTSEL and plug in USB, the board mounts as the RPI-RP2 drive, Thonny installs MicroPython, and the board reboots into MicroPython](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/install-flow.png)
 
 *Figure 1. The four stages of flashing MicroPython. The detailed steps are below.*
 
