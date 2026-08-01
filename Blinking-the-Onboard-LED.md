@@ -44,10 +44,10 @@ Make sure you have:
    led = Pin("LED", Pin.OUT)   # onboard LED
 
    while True:
-       led.on()
-       sleep(1)
-       led.off()
-       sleep(1)
+       led.value(1)
+       time.sleep(1)
+       led.value(0)
+       time.sleep(1)
 ```
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
