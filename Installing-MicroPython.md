@@ -39,7 +39,8 @@ Make sure you have:
 
 3. While still holding BOOTSEL, **plug the board into USB**. It mounts as a USB drive named **`RPI-RP2`**. Release the button.
 
-   ![Screenshot: the RPI-RP2 drive appearing in the file manager](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/screenshot-rpi-rp2-drive.png)
+   ![Screenshot: the RPI-RP2 drive appearing in the file manager](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-rpi-rp2-drive.webp)
+
    *Figure 2. The board appears as an RPI-RP2 drive.*
 
 4. **Open Thonny's interpreter settings** via **Tools → Options → Interpreter**. Choose **Raspberry Pi Pico / MicroPython** as the interpreter, then click **Install or update firmware**.
