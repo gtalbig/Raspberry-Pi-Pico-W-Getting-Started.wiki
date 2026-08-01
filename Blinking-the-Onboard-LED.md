@@ -56,7 +56,7 @@ Make sure you have:
 
 4. Click the green **Run** button (or press **F5**).
 
-<img width="1024" height="236" alt="image" src="https://github.com/user-attachments/assets/d7566ff1-1978-44f0-85ca-37a1c6829163" />
+<img width="1024" height="207" alt="image" src="https://github.com/user-attachments/assets/d7566ff1-1978-44f0-85ca-37a1c6829163" />
 
 5. To stop the program, click the red **Stop** button.
 
