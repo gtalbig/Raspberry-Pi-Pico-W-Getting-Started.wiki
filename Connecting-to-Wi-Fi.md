@@ -63,7 +63,7 @@ Make sure you have:
 5. Watch the **Shell** panel while the board connects.
 
 > [!TIP]
-> A ready-made version is available as [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/wifi_connect.py).
+> A ready-made version is available as [`wifi_connect.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/wifi_connect.py).
 
 ---
 
