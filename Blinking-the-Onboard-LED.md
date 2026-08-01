@@ -33,6 +33,8 @@ Make sure you have:
 
 1. In Thonny, open a **new file** (click the **New** icon).
 
+<img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/ecabc211-bb8c-40e1-a590-2c9028c17e74" />
+
 2. **Type the program** exactly as shown:
 
 ```python
@@ -49,6 +51,8 @@ Make sure you have:
 ```
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
+
+<img width="290" height="323" alt="image" src="https://github.com/user-attachments/assets/e184ac65-1f78-48f0-873b-742321f27361" />
 
 4. Click the green **Run** button (or press **F5**).
 
