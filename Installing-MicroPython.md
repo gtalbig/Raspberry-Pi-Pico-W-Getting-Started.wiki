@@ -74,7 +74,7 @@ Type "help()" for more information.
 
 The board now runs MicroPython and is ready for its first program.
 
-![Screenshot: the Thonny Shell showing the MicroPython prompt](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/screenshot-shell-prompt.png)
+![Screenshot: the Thonny Shell showing the MicroPython prompt](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-shell-prompt.webp)
 
 *Figure 5. The MicroPython prompt in Thonny's Shell after a successful install.*
 
