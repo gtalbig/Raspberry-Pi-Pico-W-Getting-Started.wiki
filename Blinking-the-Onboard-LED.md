@@ -33,30 +33,30 @@ Make sure you have:
 
 1. In Thonny, open a **new file** (click the **New** icon).
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e5c66685-f381-40f4-8616-f216491dbd54" />
+    <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e5c66685-f381-40f4-8616-f216491dbd54" />
 
 2. **Type the program** exactly as shown:
 
-```python
-   from machine import Pin
-   import time
+    ```python
+       from machine import Pin
+       import time
 
-   led = Pin("LED", Pin.OUT)   # onboard LED
+       led = Pin("LED", Pin.OUT)   # onboard LED
 
-   while True:
-       led.value(1)
-       time.sleep(1)
-       led.value(0)
-       time.sleep(1)
-```
+       while True:
+           led.value(1)
+           time.sleep(1)
+           led.value(0)
+           time.sleep(1)
+    ```
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
 
-<img width="600" height="107" alt="image" src="https://github.com/user-attachments/assets/9cfdd75d-1a12-410d-83fa-fb628cd73886" />
+    <img width="600" height="107" alt="image" src="https://github.com/user-attachments/assets/9cfdd75d-1a12-410d-83fa-fb628cd73886" />
 
 4. Click the green **Run** button (or press **F5**).
 
-<img width="600" height="107" alt="image" src="https://github.com/user-attachments/assets/d7566ff1-1978-44f0-85ca-37a1c6829163" />
+    <img width="600" height="107" alt="image" src="https://github.com/user-attachments/assets/d7566ff1-1978-44f0-85ca-37a1c6829163" />
 
 5. To stop the program, click the red **Stop** button.
 
