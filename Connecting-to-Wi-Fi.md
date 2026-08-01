@@ -31,7 +31,7 @@ Make sure you have:
 
 ## Steps
 
-1. In Thonny, open a **new file**.
+1. In Thonny, open a new file (click the New icon).
 
 2. **Type the program**, replacing the two placeholder values with your own network details:
 
