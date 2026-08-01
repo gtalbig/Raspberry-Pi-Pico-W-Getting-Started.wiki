@@ -1,21 +1,21 @@
-**### Pico W Guide**
+### Pico W Guide
 
-****[Home](Home)****
+**[Home](Home)**
 
-**---**
+---
 
-**- [[Meet the Pico W]]**
-**- [[Working with MicroPython]]**
-**- [[Installing MicroPython]]**
-**- [[Blinking the Onboard LED]]**
-**- [[Connecting to Wi-Fi]]**
-**- [[Pinout and Specifications]]**
+- [[Meet the Pico W]]
+- [[Working with MicroPython]]
+- [[Installing MicroPython]]
+- [[Blinking the Onboard LED]]
+- [[Connecting to Wi-Fi]]
+- [[Pinout and Specifications]]
 
-**---**
+---
 
-****Downloads****
-**- [blink.py](https://github.com/gtalbig/pico-w-guide/blob/main/files/blink.py)**
-**- [wifi_connect.py](https://github.com/gtalbig/pico-w-guide/blob/main/files/wifi_connect.py)**
-**- [Quick Reference (PDF)](https://github.com/gtalbig/pico-w-guide/raw/main/files/Pico-W-Quick-Reference.pdf)**
+**Downloads**
+- [blink.py](https://github.com/gtalbig/pico-w-guide/blob/main/files/blink.py)
+- [wifi_connect.py](https://github.com/gtalbig/pico-w-guide/blob/main/files/wifi_connect.py)
+- [Quick Reference (PDF)](https://github.com/gtalbig/pico-w-guide/raw/main/files/Pico-W-Quick-Reference.pdf)
 
-**[Contact](mailto:gtal5555@gmail.com)**
+[Contact](mailto:gtal5555@gmail.com)
