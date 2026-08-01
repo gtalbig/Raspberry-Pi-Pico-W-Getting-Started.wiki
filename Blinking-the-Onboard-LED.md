@@ -33,7 +33,7 @@ Make sure you have:
 
 1. In Thonny, open a **new file** (click the **New** icon).
 
-<img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/ecabc211-bb8c-40e1-a590-2c9028c17e74" />
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/47ac13f7-71f7-41a2-ad54-ed3055c76672" />
 
 2. **Type the program** exactly as shown:
 
@@ -52,12 +52,11 @@ Make sure you have:
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
 
-<img width="290" height="323" alt="image" src="https://github.com/user-attachments/assets/e184ac65-1f78-48f0-873b-742321f27361" />
+<img width="290" height="323" alt="image" src="https://github.com/user-attachments/assets/47d5b8f9-de8b-428d-bbb9-aeb834efee9a" />
 
 4. Click the green **Run** button (or press **F5**).
 
-<img width="396" height="342" alt="image" src="https://github.com/user-attachments/assets/7b995219-5b8d-49a2-8907-548654ef9b85" />
-
+<img width="323" height="290" alt="image" src="https://github.com/user-attachments/assets/ad264754-dbb7-408b-a079-c83b07450070" />
 
 5. To stop the program, click the red **Stop** button.
 
