@@ -70,7 +70,7 @@ Turning the onboard LED on is a single, readable line of MicroPython:
 ```python
 from machine import Pin
 Pin("LED", Pin.OUT).on()   # onboard LED on
-```
+```python
 
 The `machine` module reaches straight into the hardware, and `"LED"` names the onboard light. You will run a complete blinking version of this in [[Blinking the Onboard LED]].
 
