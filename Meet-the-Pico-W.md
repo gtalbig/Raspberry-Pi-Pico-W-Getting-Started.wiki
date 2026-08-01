@@ -87,7 +87,7 @@ What happens, in order, each time the board receives power:
 
 A **weather-station node** shows the board at its best. A temperature-and-humidity sensor connects to the GPIO pins, and the board runs from a USB battery. A short MicroPython program reads the sensor every minute and — over the onboard Wi-Fi — posts the readings to a web dashboard. No extra network hardware is required: sensing and connectivity live on the same board. It is exactly the kind of build the rest of this guide prepares you for.
 
-<img width="750" height="500" alt="raspberry-pi-pico-w-weather-station-mobile-app" src="https://github.com/user-attachments/assets/51399b66-b117-454e-a2a5-fa6c34a93c98" />
+<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/c3670f82-109e-4ad4-99aa-39512e6ee8d7" />
 
 
 ---
