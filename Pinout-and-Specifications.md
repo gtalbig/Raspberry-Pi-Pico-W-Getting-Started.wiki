@@ -38,9 +38,10 @@ A quick-reference page for the technical details you'll return to while building
 ## Pinout Diagram
 
 <img width="824" height="483" alt="image" src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/Raspberry_pi_pico_w_pinout.png" />
-
-
+ 
 *Figure 1. The full Pico W pinout, colour-coded by function — see the [pin categories](#pin-categories) table below.*
+
+
 ---
 
 ## Pin Categories
