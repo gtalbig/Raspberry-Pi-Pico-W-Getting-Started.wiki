@@ -71,7 +71,7 @@ Waiting for connection...
 Connected to YOUR_NETWORK_NAME
 Network configuration: (X.X.X.X)
 ```
-<img width="617" height="181" alt="image" src="https://github.com/user-attachments/assets/9654b557-6c99-4429-a132-40435a4b1c5a" />
+<img width="1024" height="300" alt="image" src="https://github.com/user-attachments/assets/33b69ede-d0e0-4bc7-8656-4b2a758490a0" />
 
 The Pico W is now on your Wi-Fi network and ready for internet-connected projects.
 
