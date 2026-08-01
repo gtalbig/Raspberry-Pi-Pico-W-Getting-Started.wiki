@@ -87,7 +87,7 @@ What happens, in order, each time the board receives power:
 
 A **weather-station node** shows the board at its best. A temperature-and-humidity sensor connects to the GPIO pins, and the board runs from a USB battery. A short MicroPython program reads the sensor every minute and — over the onboard Wi-Fi — posts the readings to a web dashboard. No extra network hardware is required: sensing and connectivity live on the same board. It is exactly the kind of build the rest of this guide prepares you for.
 
-<img width="624" height="283" alt="image" src="https://github.com/user-attachments/assets/c3670f82-109e-4ad4-99aa-39512e6ee8d7" />
+<img width="624" height="483" alt="image" src="https://github.com/user-attachments/assets/c3670f82-109e-4ad4-99aa-39512e6ee8d7" />
 
 
 ---
