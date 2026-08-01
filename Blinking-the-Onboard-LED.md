@@ -52,7 +52,7 @@ Make sure you have:
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
 
-<img width="290" height="323" alt="image" src="https://github.com/user-attachments/assets/47d5b8f9-de8b-428d-bbb9-aeb834efee9a" />
+<img width="1024" height="207" alt="image" src="https://github.com/user-attachments/assets/9cfdd75d-1a12-410d-83fa-fb628cd73886" />
 
 4. Click the green **Run** button (or press **F5**).
 
