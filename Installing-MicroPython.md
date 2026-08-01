@@ -51,7 +51,7 @@ Make sure you have:
 
 5. In the dialog, select **Raspberry Pi Pico W** as the variant, then click **Install**. Wait for the progress bar to finish.
 
-   ![Screenshot: the Install MicroPython dialog with the Pico W variant selected](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-install-dialog.webp)
+<img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-install-dialog.webp" alt="Screenshot: the Install MicroPython dialog with the Pico W variant selected" width="520">
 
    *Figure 4. Selecting the Pico W variant, then installing.*
 
