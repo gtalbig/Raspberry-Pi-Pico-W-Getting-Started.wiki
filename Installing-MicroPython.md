@@ -39,21 +39,21 @@ Make sure you have:
 
 3. While still holding BOOTSEL, **plug the board into USB**. It mounts as a USB drive named **`RPI-RP2`**. Release the button.
 
-<img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-rpi-rp2-drive.webp" alt="Screenshot: the RPI-RP2 drive appearing in the file manager" width="520">
+    <img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-rpi-rp2-drive.webp" alt="Screenshot: the RPI-RP2 drive appearing in the file manager" width="520">
 
-   *Figure 2. The board appears as an RPI-RP2 drive.*
+    *Figure 2. The board appears as an RPI-RP2 drive.*
 
 4. **Open Thonny's interpreter settings** via **Tools → Options → Interpreter**. Choose **Raspberry Pi Pico / MicroPython** as the interpreter, then click **Install or update firmware**.
 
-<img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-thonny-menu.webp" alt="Screenshot: Thonny's Interpreter options tab with the firmware install link" width="520">
+    <img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-thonny-menu.webp" alt="Screenshot: Thonny's Interpreter options tab with the firmware install link" width="520">
 
-*Figure 3. The Interpreter tab in Thonny's options, with the firmware install link.*
+    *Figure 3. The Interpreter tab in Thonny's options, with the firmware install link.*
 
 5. In the dialog, select **Raspberry Pi Pico W** as the variant, then click **Install**. Wait for the progress bar to finish.
 
-<img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-install-dialog.webp" alt="Screenshot: the Install MicroPython dialog with the Pico W variant selected" width="520">
+    <img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-install-dialog.webp" alt="Screenshot: the Install MicroPython dialog with the Pico W variant selected" width="520">
 
-   *Figure 4. Selecting the Pico W variant, then installing.*
+    *Figure 4. Selecting the Pico W variant, then installing.*
 
 6. When Thonny reports it is done, the board **reboots automatically** into MicroPython.
 
