@@ -27,7 +27,8 @@ Because it is inexpensive, well-documented, and programmable in an approachable 
 
 ## On the Board
 
-![img width="1060" height="640" alt="board-anatomy" src="https://github.com/user-attachments/assets/d3222803-bf03-4a8c-a842-62a701a5d431"]
+![Anatomy of the Pico W board, labelling the micro-USB port, wireless module, BOOTSEL button, GPIO pins, RP2040 chip, onboard LED, and castellated edge](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/board-anatomy.png)
+
 *Figure 1. Physical layout of the Raspberry Pi Pico W.*
 
 | Component | Purpose |
