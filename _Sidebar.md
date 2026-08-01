@@ -14,7 +14,7 @@
 ### ---
 
 ### **Downloads**
-###  [blink.py](https://github.com/gtalbig/pico-w-guide/blob/main/files/blink.py)
+###  [blink.py](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/blink.py)
 ###  [wifi_connect.py](https://github.com/gtalbig/pico-w-guide/blob/main/files/wifi_connect.py)
 ###  [Quick Reference (PDF)](https://github.com/gtalbig/pico-w-guide/raw/main/files/Pico-W-Quick-Reference.pdf)
 
