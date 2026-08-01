@@ -29,16 +29,18 @@ Because it is inexpensive, well-documented, and programmable in an approachable 
 
 ![Anatomy of the Pico W board, labelling the micro-USB port, wireless module, BOOTSEL button, GPIO pins, RP2040 chip, onboard LED, and castellated edge](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/raspberry_pi_pico_advanced_kit.jpg)
 
-*Figure 1. Physical layout of the Raspberry Pi Pico W.*
+*Figure 1. Physical layout of the Raspberry Pi Pico. The Pico W shares this layout and adds an onboard 2.4 GHz Wi-Fi + Bluetooth module.*
 
 | Component | Purpose |
 |-----------|---------|
-| **RP2040** | The dual-core processor that runs your program |
-| **Wireless module** | Provides Wi-Fi and Bluetooth |
-| **micro-USB port** | Power and data connection to your computer |
-| **BOOTSEL button** | Puts the board into firmware-flashing mode |
-| **Onboard LED** | A built-in status light used in your first program |
-| **GPIO pins** | 40 pins for connecting sensors and components |
+| **RP2040 MCU** | Dual-core 32-bit Arm Cortex-M0+, 264 KB SRAM, up to 133 MHz — runs your program |
+| **2 MB Quad-SPI flash** | Stores the MicroPython firmware and your program files |
+| **USB Micro-B port** | Power and data connection to your computer |
+| **Boot selection (BOOTSEL) button** | Puts the board into firmware-flashing mode |
+| **Programmable LED** | Built-in status light used in your first program |
+| **Built-in temperature sensor** | 12-bit on-chip sensor you can read from your code |
+| **Castellated edges** | SMT-friendly edges for soldering the board onto a carrier |
+| **0.1″ spacing pads** | Breadboard-friendly pin spacing |
 
 ---
 
