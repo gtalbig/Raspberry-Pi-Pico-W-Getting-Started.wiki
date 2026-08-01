@@ -62,7 +62,7 @@ Make sure you have:
 5. To stop the program, click the red **Stop** button.
 
 > [!TIP]
-> Prefer not to type it? Download [`blink.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/files/blink.py) and save its contents as `main.py`.
+> Prefer not to type it? Download [`blink.py`](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/blink.py) and save its contents as `main.py`.
 
 ---
 
