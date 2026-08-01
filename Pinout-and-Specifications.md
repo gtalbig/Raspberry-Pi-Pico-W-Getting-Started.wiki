@@ -42,15 +42,16 @@ A look-up page for the technical details you'll return to while building. It cov
 
 ## Pin Categories
 
-| Category | Colour | Purpose |
-|----------|--------|---------|
-| **GPIO / digital** | 🔵 Cyan | General-purpose digital input/output |
-| **Power** | 🔴 Raspberry | Supply and output voltages (VBUS, VSYS, 3V3) |
-| **ADC-capable** | 🟢 Green | Pins that can read analog voltages (GP26–GP28) |
-| **Control** | 🟠 Amber | Board control (RUN, 3V3_EN) |
-| **Ground** | ⚫ Grey | Common ground (GND) |
+The pinout above is colour-coded. Each physical pin's main type is shown by its colour:
 
----
+| Colour | Pin type | Examples |
+|--------|----------|----------|
+| 🟢 **Green** | GPIO — general-purpose digital I/O | GP0–GP28 |
+| 🟢 **Dark green** | ADC — analog input | GP26–GP28 (ADC0–2) · ADC_VREF · AGND |
+| 🔴 **Red** | Power | VBUS · VSYS |
+| 🩷 **Pink** | Power / system control | 3V3(OUT) · 3V3_EN · RUN |
+| ⚫ **Black** | Ground | GND |
+
 
 ## Key Pins
 
