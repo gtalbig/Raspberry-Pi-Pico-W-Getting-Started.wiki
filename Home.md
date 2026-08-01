@@ -1,9 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><p><img src="https://raw.githubusercontent.com/gtalbig/pico-w-guide/main/images/banner.png" alt="Raspberry Pi Pico W"></p>
-&lt;div align="center"&gt;
 <p><strong>A practical guide to the Raspberry Pi Pico W — from first flash to a Wi-Fi–connected board.</strong></p>
-&lt;/div&gt;
 <blockquote>
 <p>[!NOTE]
 This is an independent community guide. It is not affiliated with or endorsed by Raspberry Pi Ltd.</p>
@@ -48,18 +46,11 @@ Page | What it covers
 
 <hr>
 <h2>Contact</h2>
-&lt;div align="center"&gt;
-<p><a href="mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide"><img src="https://img.shields.io/badge/Email-gtal5555@gmail.com-C8264E?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Email"></a></p>
-<p><strong><a href="mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide">gtal5555@gmail.com</a></strong> · Guy Tal</p>
-&lt;/div&gt;</body></html><!--EndFragment-->
+<p>Questions, corrections, or documentation work — <strong>Guy Tal</strong>, <a href="mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide">gtal5555@gmail.com</a>.</p></body></html><!--EndFragment-->
 </body>
 </html>![Raspberry Pi Pico W](https://raw.githubusercontent.com/gtalbig/pico-w-guide/main/images/banner.png)
 
-<div align="center">
-
 **A practical guide to the Raspberry Pi Pico W — from first flash to a Wi-Fi–connected board.**
-
-</div>
 
 > [!NOTE]
 > This is an independent community guide. It is not affiliated with or endorsed by Raspberry Pi Ltd.
@@ -117,13 +108,9 @@ flowchart LR
 
 The full flash → blink → connect flow, start to finish.
 
-<div align="center">
-
 [![Watch the Pico W walkthrough](https://raw.githubusercontent.com/gtalbig/pico-w-guide/main/images/video-thumbnail.png)](https://www.youtube.com/watch?v=jyfxGpDIYdk)
 
 ▶ **[[Watch on YouTube](https://www.youtube.com/watch?v=jyfxGpDIYdk)](https://www.youtube.com/watch?v=jyfxGpDIYdk)**
-
-</div>
 
 ---
 
@@ -139,10 +126,4 @@ The full flash → blink → connect flow, start to finish.
 
 ## Contact
 
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-[gtal5555@gmail.com](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide)-C8264E?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide)
-
-**[gtal5555@gmail.com](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide)** · Guy Tal
-
-</div>
+Questions, corrections, or documentation work — **Guy Tal**, [[gtal5555@gmail.com](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide)](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide).
