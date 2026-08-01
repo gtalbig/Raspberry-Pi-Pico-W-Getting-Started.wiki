@@ -52,6 +52,9 @@ Make sure you have:
 
 4. Click the green **Run** button (or press **F5**).
 
+<img width="396" height="342" alt="image" src="https://github.com/user-attachments/assets/7b995219-5b8d-49a2-8907-548654ef9b85" />
+
+
 5. To stop the program, click the red **Stop** button.
 
 > [!TIP]
@@ -62,6 +65,11 @@ Make sure you have:
 ## Result
 
 The small green onboard LED blinks steadily — on for half a second, off for half a second — until you press **Stop**. Because you saved it as `main.py`, it will also run automatically whenever the board is powered, even without a computer attached.
+
+
+https://github.com/user-attachments/assets/72d4acc5-8ed6-4f0d-805e-8ac02dcf5234
+
+
 
 ---
 
