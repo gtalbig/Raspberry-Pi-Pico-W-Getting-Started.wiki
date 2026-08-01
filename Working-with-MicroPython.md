@@ -39,7 +39,7 @@ Everything else is an ordinary module you import when you need it.
 
 From writing a line to seeing a result:
 
-![How code runs: you type Python in Thonny, it is sent over USB to the board, MicroPython on the RP2040 interprets it, the chip acts on pins and Wi-Fi, and the result is printed back to Thonny's REPL](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/code-flow.png)
+![How code runs: you type Python in Thonny, it is sent over USB to the board, MicroPython on the RP2040 interprets it, the chip acts on pins and Wi-Fi, and the result is printed back to Thonny's REPL](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/code-flow.png)
 
 ---
 
