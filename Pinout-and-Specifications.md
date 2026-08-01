@@ -4,7 +4,7 @@
 
 A quick-reference page for the technical details you'll return to while building — specifications, the full pinout, safe electrical limits, and the modules you'll import.
 
-![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/specs-strip.png)
+![Key specs at a glance: 133 MHz clock, 264 KB SRAM, 2 MB flash, 26 GPIO pins, and 2.4 GHz Wi-Fi plus Bluetooth](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/specs-strip.png)
 
 ## On This Page
 - [Board Specifications](#board-specifications)
@@ -37,7 +37,7 @@ A quick-reference page for the technical details you'll return to while building
 
 ## Pinout Diagram
 
-![Labelled pinout of the Raspberry Pi Pico W showing the top rows of the pin header, colour-coded by function](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/Raspberry_pi_pico_w_pinout.png)
+![Labelled pinout of the Raspberry Pi Pico W showing the top rows of the pin header, colour-coded by function](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/Raspberry_pi_pico_w_pinout.png)
 
 *Figure 1. The full Pico W pinout, colour-coded by function — see the [pin categories](#pin-categories) table below.*
 ---
@@ -84,7 +84,7 @@ The pins you'll reach for most often:
 | VSYS input range | 1.8 – 5.5 V |
 | 3V3 output | 3.3 V (limited current — not for motors) |
 
-![Voltage safe-range gauge — VSYS input is safe from 1.8 to 5.5 volts; above 5.5 volts risks damage; GPIO logic runs at 3.3 volts and is not 5 volt tolerant](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/voltage-range%20(1).png)
+![Voltage safe-range gauge — VSYS input is safe from 1.8 to 5.5 volts; above 5.5 volts risks damage; GPIO logic runs at 3.3 volts and is not 5 volt tolerant](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/voltage-range%20(1).png)
 ---
 
 ## MicroPython Modules
