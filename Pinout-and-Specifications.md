@@ -4,7 +4,7 @@
 
 A quick-reference page for the technical details you'll return to while building — specifications, the full pinout, safe electrical limits, and the modules you'll import.
 
-<img width="800" height="100" alt="specs-strip (1)" src="https://github.com/user-attachments/assets/a5bc9911-9d1e-4799-a33e-c004498ee0a8" />
+<img width="800" height="120" alt="specs-strip (1)" src="https://github.com/user-attachments/assets/a5bc9911-9d1e-4799-a33e-c004498ee0a8" />
 
 
 ## On This Page
