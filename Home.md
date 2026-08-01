@@ -13,7 +13,7 @@
 
 1. [Where to Start](#where-to-start)
 2. [The Guide](#the-guide)
-3. [Video Walkthrough](#video-walkthrough)
+3. [Watch a Walkthrough](#watch-a-walkthrough)
 4. [Downloads](#downloads)
 5. [Contact](#contact)
 
