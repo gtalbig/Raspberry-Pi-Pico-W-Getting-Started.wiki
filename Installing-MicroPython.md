@@ -4,7 +4,7 @@
 
 Install the **MicroPython firmware** onto a new Pico W so it can run Python programs. You do this once per board.
 
-![The flashing flow at a glance: hold BOOTSEL and plug in USB, the board mounts as the RPI-RP2 drive, Thonny installs MicroPython, and the board reboots into MicroPython](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/install-flow.png)
+![The flashing flow at a glance: hold BOOTSEL and plug in USB, the board mounts as the RPI-RP2 drive, Thonny installs MicroPython, and the board reboots into MicroPython](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/install-flow.png)
 
 *Figure 1. The four stages of flashing MicroPython. The detailed steps are below.*
 
@@ -39,19 +39,19 @@ Make sure you have:
 
 3. While still holding BOOTSEL, **plug the board into USB**. It mounts as a USB drive named **`RPI-RP2`**. Release the button.
 
-   ![Screenshot: the RPI-RP2 drive appearing in the file manager](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-rpi-rp2-drive.webp)
+   ![Screenshot: the RPI-RP2 drive appearing in the file manager](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-rpi-rp2-drive.webp)
 
    *Figure 2. The board appears as an RPI-RP2 drive.*
 
 4. **Open Thonny's interpreter settings** via **Tools → Options → Interpreter**. Choose **Raspberry Pi Pico / MicroPython** as the interpreter, then click **Install or update firmware**.
 
-   ![Screenshot: Thonny's Interpreter options tab with the firmware install link](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-thonny-menu.webp)
+   ![Screenshot: Thonny's Interpreter options tab with the firmware install link](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-thonny-menu.webp)
 
    *Figure 3. The Interpreter tab in Thonny's options, with the firmware install link.*
 
 5. In the dialog, select **Raspberry Pi Pico W** as the variant, then click **Install**. Wait for the progress bar to finish.
 
-   ![Screenshot: the Install MicroPython dialog with the Pico W variant selected](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-install-dialog.webp)
+   ![Screenshot: the Install MicroPython dialog with the Pico W variant selected](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-install-dialog.webp)
 
    *Figure 4. Selecting the Pico W variant, then installing.*
 
@@ -74,7 +74,7 @@ Type "help()" for more information.
 
 The board now runs MicroPython and is ready for its first program.
 
-![Screenshot: the Thonny Shell showing the MicroPython prompt](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-shell-prompt.webp)
+![Screenshot: the Thonny Shell showing the MicroPython prompt](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/screenshot-shell-prompt.webp)
 
 *Figure 5. The MicroPython prompt in Thonny's Shell after a successful install.*
 
