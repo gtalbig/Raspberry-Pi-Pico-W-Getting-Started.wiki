@@ -45,9 +45,9 @@ Make sure you have:
 
    while True:
        led.on()
-       sleep(0.5)
+       sleep(1)
        led.off()
-       sleep(0.5)
+       sleep(1)
 ```
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/a6560a7c-8401-4259-b841-541bb4277812
 
 ## Take It Further
 
-Change both `sleep(0.5)` values to `sleep(0.1)` and run again. The LED now flashes about five times per second. Adjusting a single number and watching the hardware respond is the core loop of physical computing.
+Change both `sleep(1)` values to `sleep(1)` and run again. The LED now flashes about five times per second. Adjusting a single number and watching the hardware respond is the core loop of physical computing.
 
 ---
 
