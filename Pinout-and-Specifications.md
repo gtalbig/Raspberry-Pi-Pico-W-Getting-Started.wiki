@@ -34,7 +34,7 @@ A look-up page for the technical details you'll return to while building. It cov
 
 ## Pinout Diagram
 
-![Labelled pinout of the Raspberry Pi Pico W showing the top rows of the pin header, colour-coded by function](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/pinout.png)
+![Labelled pinout of the Raspberry Pi Pico W showing the top rows of the pin header, colour-coded by function](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/pinout.png)
 
 *Figure 1. Pico W pin header (top rows shown). Colours indicate pin function — see the [pin categories](#pin-categories) table below.*
 
