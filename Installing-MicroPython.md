@@ -44,7 +44,7 @@ Make sure you have:
 
 4. **Open Thonny's interpreter settings** via **Tools → Options → Interpreter**. Choose **Raspberry Pi Pico / MicroPython** as the interpreter, then click **Install or update firmware**.
 
-   ![Screenshot: Thonny's Interpreter options tab with the firmware install link](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/screenshot-thonny-menu.png)
+   ![Screenshot: Thonny's Interpreter options tab with the firmware install link](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/screenshot-thonny-menu.webp)
    *Figure 3. The Interpreter tab in Thonny's options, with the firmware install link.*
 
 5. In the dialog, select **Raspberry Pi Pico W** as the variant, then click **Install**. Wait for the progress bar to finish.
