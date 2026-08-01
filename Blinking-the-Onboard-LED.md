@@ -4,7 +4,7 @@
 
 Write and run a short MicroPython program that flashes the **onboard LED** on and off once per second — the first sign the board is running code you wrote.
 
-![Blink timing diagram: the LED is on for 0.5 seconds, then off for 0.5 seconds, repeating in a steady one-second cycle](https://raw.githubusercontent.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/main/images/blink-pattern.png)
+![Blink timing diagram: the LED is on for 0.5 seconds, then off for 0.5 seconds, repeating in a steady one-second cycle](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/blink-pattern.png)
 
 *Figure 1. The blink pattern — on for half a second, off for half a second, repeating.*
 
