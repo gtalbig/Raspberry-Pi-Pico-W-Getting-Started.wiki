@@ -2,14 +2,13 @@
 
 [Home](Home) › Pinout and Specifications
 
-A look-up page for the technical details you'll return to while building. It covers, in order:
-
-- [Board specifications](#board-specifications) — processor, memory, wireless, and power at a glance
-- [Pinout diagram](#pinout-diagram) — a labelled map of the pin header
-- [Pin categories](#pin-categories) — what each type of pin is for
-- [Key pins](#key-pins) — the specific pins you'll use most often
-- [Electrical limits](#electrical-limits) — safe voltage and current values
-- [MicroPython modules](#micropython-modules) — what to import for common jobs
+## On This Page
+- [Board Specifications](#board-specifications)
+- [Pinout Diagram](#pinout-diagram)
+- [Pin Categories](#pin-categories)
+- [Key Pins](#key-pins)
+- [Electrical Limits](#electrical-limits)
+- [MicroPython Modules](#micropython-modules)
 
 ---
 
