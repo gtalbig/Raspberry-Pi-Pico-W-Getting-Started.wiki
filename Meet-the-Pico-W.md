@@ -27,7 +27,7 @@ Because it is inexpensive, well-documented, and programmable in an approachable 
 
 ## On the Board
 
-![Anatomy of the Pico W board, labelling the micro-USB port, wireless module, BOOTSEL button, GPIO pins, RP2040 chip, onboard LED, and castellated edge](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/raspberry_pi_pico_advanced_kit.jpg)
+![Anatomy of the Pico W board, labelling the micro-USB port, wireless module, BOOTSEL button, GPIO pins, RP2040 chip, onboard LED, and castellated edge](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/raspberry_pi_pico_advanced_kit.jpg)
 
 *Figure 1. Physical layout of the Raspberry Pi Pico. The Pico W shares this layout and adds an onboard 2.4 GHz Wi-Fi + Bluetooth module.*
 
@@ -79,7 +79,7 @@ You will use this LED in your first program, so it is worth remembering now: ref
 
 What happens, in order, each time the board receives power:
 
-![Boot sequence: power applied, then a BOOTSEL check — if held, the board appears as an RPI-RP2 USB drive ready to flash; if not, the RP2040 loads firmware, runs main.py automatically, and loops until power is removed](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/boot-sequence.png)
+![Boot sequence: power applied, then a BOOTSEL check — if held, the board appears as an RPI-RP2 USB drive ready to flash; if not, the RP2040 loads firmware, runs main.py automatically, and loops until power is removed](https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/boot-sequence.png)
 
 ---
 
