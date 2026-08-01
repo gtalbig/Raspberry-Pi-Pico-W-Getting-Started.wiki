@@ -67,7 +67,7 @@ Make sure you have:
 The small green onboard LED blinks steadily — on for half a second, off for half a second — until you press **Stop**. Because you saved it as `main.py`, it will also run automatically whenever the board is powered, even without a computer attached.
 
 
-https://github.com/user-attachments/assets/72d4acc5-8ed6-4f0d-805e-8ac02dcf5234
+https://github.com/user-attachments/assets/a6560a7c-8401-4259-b841-541bb4277812
 
 
 
