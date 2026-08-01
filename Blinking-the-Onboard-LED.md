@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/a6560a7c-8401-4259-b841-541bb4277812
 
 ## Take It Further
 
-Change both `sleep(1)` values to `sleep(1)` and run again. The LED now flashes about five times per second. Adjusting a single number and watching the hardware respond is the core loop of physical computing.
+Change both `sleep(1)` values to `sleep(0.1)` and run again. The LED now flashes about five times per second. Adjusting a single number and watching the hardware respond is the core loop of physical computing.
 
 ---
 
