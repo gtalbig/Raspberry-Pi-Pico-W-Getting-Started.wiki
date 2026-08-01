@@ -59,4 +59,4 @@ A full external walkthrough on YouTube: [Getting Started with MicroPython and th
 
 ## Contact
 
-Questions, corrections, or documentation work — **Guy Tal**, [gtal5555@gmail.com](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide).
+**Guy Tal**, [gtal5555@gmail.com](mailto:gtal5555@gmail.com?subject=Pico%20W%20Guide).
