@@ -33,7 +33,7 @@ Make sure you have:
 
 1. In Thonny, open a **new file** (click the **New** icon).
 
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/47ac13f7-71f7-41a2-ad54-ed3055c76672" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e5c66685-f381-40f4-8616-f216491dbd54" />
 
 2. **Type the program**, replacing the two placeholder values with your own network details:
 
