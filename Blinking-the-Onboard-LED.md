@@ -52,11 +52,11 @@ Make sure you have:
 
 3. Click **Save**, choose **Raspberry Pi Pico**, and name the file **`main.py`**.
 
-<img width="600" height="207" alt="image" src="https://github.com/user-attachments/assets/9cfdd75d-1a12-410d-83fa-fb628cd73886" />
+<img width="600" height="407" alt="image" src="https://github.com/user-attachments/assets/9cfdd75d-1a12-410d-83fa-fb628cd73886" />
 
 4. Click the green **Run** button (or press **F5**).
 
-<img width="600" height="207" alt="image" src="https://github.com/user-attachments/assets/d7566ff1-1978-44f0-85ca-37a1c6829163" />
+<img width="600" height="407" alt="image" src="https://github.com/user-attachments/assets/d7566ff1-1978-44f0-85ca-37a1c6829163" />
 
 5. To stop the program, click the red **Stop** button.
 
