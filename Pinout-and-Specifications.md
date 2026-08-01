@@ -78,13 +78,13 @@ The pins you'll reach for most often:
 > [!CAUTION]
 > Exceeding these values can permanently damage the board. When in doubt, stay well inside them.
 
-| Limit | Value |
-|-------|-------|
-| GPIO logic level | **3.3 V** (⚠️ not 5 V tolerant) |
-| Max current **per** GPIO pin | ~12 mA |
-| Recommended total GPIO current | ≤ 50 mA combined |
-| VSYS input range | 1.8 – 5.5 V |
-| 3V3 output | 3.3 V (limited current — not for motors) |
+    | Limit | Value |
+    |-------|-------|
+    | GPIO logic level | **3.3 V** (⚠️ not 5 V tolerant) |
+    | Max current **per** GPIO pin | ~12 mA |
+    | Recommended total GPIO current | ≤ 50 mA combined |
+    | VSYS input range | 1.8 – 5.5 V |
+    | 3V3 output | 3.3 V (limited current — not for motors) |
 
 <img src="https://github.com/gtalbig/Raspberry-Pi-Pico-W-Getting-Started/blob/main/images/voltage-range%20(1).png" alt="Screenshot: the Install MicroPython dialog with the Pico W variant selected" width="800">
 ---
