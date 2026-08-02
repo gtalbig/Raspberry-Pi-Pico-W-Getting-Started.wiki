@@ -24,8 +24,6 @@ Make sure you have:
 - [ ] The Pico W connected via USB
 - [ ] Thonny open, with the MicroPython (Pico) interpreter selected
 
-> [!WARNING]
-> Use the name `"LED"` — **not** `Pin(25)`. On the Pico W the onboard LED is wired through the wireless chip, so `Pin(25)` does nothing. See *The Onboard LED* on [[Meet the Pico W]].
 
 ---
 
