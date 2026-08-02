@@ -2,7 +2,7 @@
 
 <img width="1000" height="200" alt="banner-bold" src="https://github.com/user-attachments/assets/12feae70-b370-4847-81bb-2c2e45a46287" />
 
-**A practical guide to the Raspberry Pi Pico W — from first flash to a Wi-Fi–connected board.**
+**Set up your Raspberry Pi Pico W, write your first program, and get it online — step by step..**
 
 > [!NOTE]
 > This is an independent community guide. It is not affiliated with or endorsed by Raspberry Pi Ltd.
